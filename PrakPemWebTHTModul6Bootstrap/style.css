@@ -1,0 +1,128 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-image: url(../images/bg.jpg); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #e0e0e0;
+  margin: 0;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.glass-card {
+  background-color: rgba(45, 48, 52, 0.1);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  border-radius: 0.5rem;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  padding: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.section-heading {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 1.75rem 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(107, 114, 128, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+}
+
+.info-list {
+  list-style: none; padding: 0; margin: 0;
+}
+.info-list li {
+  margin-bottom: 1.5rem;
+}
+.info-list li strong {
+  display: block; 
+  color: #b0b0b0; 
+  font-size: 0.875rem;
+  font-weight: 500; 
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+.info-list li span {
+  display: block; 
+  color: #ffffff; 
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.skill-card {
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(107, 114, 128, 0.3);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.skill-card-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.skill-card-body {
+  padding-top: 1rem;
+  text-align: center;
+}
+
+.skill-card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.form-label {
+  color: #d1d5db;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(107, 114, 128, 0.3);
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  color: #ffffff;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+  border-color: transparent;
+  outline: 0;
+  box-shadow: 0 0 0 2px #f97316; 
+}
+
+.btn-custom-submit {
+  width: 100%;
+  background-color: #ffffff;
+  color: #121315;
+  font-weight: 700;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  text-transform: uppercase;
+  transition: all 0.3s;
+  border: none;
+}
+
+.btn-custom-submit:hover {
+  background-color: #f97316;
+  color: #ffffff;
+}
+
+.radar-chart { width: 100%; height: auto; }
+.grid-line { fill: none; stroke: #5f6368; stroke-width: 1; }
+.axis-line { stroke: #5f6368; stroke-width: 1; }
+.skill-polygon { fill: rgba(226, 116, 4, 0.5); stroke: #e27404; stroke-width: 2; }
